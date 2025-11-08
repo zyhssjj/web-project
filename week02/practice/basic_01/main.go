@@ -1,5 +1,5 @@
 package main
-import ("fmt")
+import ("fmt";"strconv")
 //Len:计算字符串长度
 //s:输入字符串
 //count:返回字符串长度
@@ -9,6 +9,18 @@ func Len(s string) int {
 		count++
 	}
 	return count
+}
+//Huiwen:计算是否为回文数值
+//s:数值
+func Huiwen(s int) bool{
+	rev := strconv.Itoa(s)
+	for i := 0; i < Len(rev)/2; i++ {
+		if rev[i] != rev[Len(rev)-i-1] {
+			return false
+		}
+	}
+	return true
+
 }
 
 
